@@ -8,3 +8,5 @@ License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+URL: https://github.com/evalysiova/BacORF
+BugReports: https://github.com/evalysiova/BacORF/issues
