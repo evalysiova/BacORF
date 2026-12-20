@@ -1,0 +1,10 @@
+Package: BacORF
+Title: Detection of Bacterial ORFs
+Version: 1.0
+Authors@R: 
+    person("Evangelia", "Lysiova", , "evalysiova@gmail.com")
+Description: This package aims in detecting bacterial-like open reading frames, that do not include introns. It consists of seven different functions that detect both "ATG", as well as "GTG"/"TTG" initiated ORFs.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
