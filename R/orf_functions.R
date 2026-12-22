@@ -113,6 +113,7 @@ detect.orf <- function(seq_split){
 #' @param candidate Dataframe resulted from detect.orf() or non.aug.orf()
 #' @param seq_split character vector of a single sequence
 #' @return Dataframe with ORF info
+#' @export 
 
 seq.orfs <- function(candidate, seq_split) {
                 candidate$seq <- character(nrow(candidate))
@@ -136,6 +137,7 @@ seq.orfs <- function(candidate, seq_split) {
 #' Filtering ORFs by length, 100 or more nucleotides,
 #' @param candidate Dataframe with the seq column (derived by seq.orfs())
 #' @return Filtered Dataframe.
+#' @export 
 
 fun.orfs <- function(candidate) {
                 candidate_filtered <- candidate[nchar(candidate$seq) >= 100, , drop = FALSE]
